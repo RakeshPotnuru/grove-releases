@@ -3,6 +3,20 @@
     <channel>
         <title>Grove</title>
         <item>
+            <title>0.9.1</title>
+            <pubDate>Fri, 25 Dec 2026 22:50:56 +0530</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## AI agents use far fewer tokens with Grove
+
+When an agent lists scripts through Grove's MCP server, it now gets the current project only, one line per script. It can still ask for every connected project.
+
+Grove also trims long output from the scripts an agent runs or starts, keeping the beginning and the end. The full log stays in Grove.
+]]></description>
+            <enclosure url="https://github.com/RakeshPotnuru/grove-releases/releases/download/v0.9.1/Grove.dmg" length="10565361" type="application/octet-stream" sparkle:edSignature="0orpXpHM7ku4J+FtUxGJ00EYkkqrLfIc4MFLEiZPkxPFtq/7kM0IFRC5Cm+89Vq8jbBnpi446pkAj4u9em1bAw=="/>
+        </item>
+        <item>
             <title>0.9.0</title>
             <pubDate>Tue, 29 Sep 2026 22:37:42 +0530</pubDate>
             <sparkle:version>15</sparkle:version>
@@ -29,22 +43,6 @@ Refresh reloads your global scripts from disk, so edits made outside Grove show 
 A green dot appears on the icon when a script is running, and a red alert badge when one has crashed. No need to open the popover to check.
 ]]></description>
             <enclosure url="https://github.com/RakeshPotnuru/grove-releases/releases/download/v0.8.1/Grove.dmg" length="10507395" type="application/octet-stream" sparkle:edSignature="Thjt8DkG+5Uwm2TeywJWtqMtDkqfkiwLsFXHJ1QVGC0SWfOoL1HoakLmD+f0aTfobHq3LHqR2508TZsmxkjdDw=="/>
-        </item>
-        <item>
-            <title>0.8.0</title>
-            <pubDate>Sun, 20 Sep 2026 13:49:42 +0530</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Share a running script over a public URL
-
-Click Share next to Stop and Restart on any script with a detected port, and Grove opens a Cloudflare quick tunnel to it: a public HTTPS URL, live until you stop sharing. `cloudflared` isn't bundled; Grove looks for it on PATH and offers to install it with Homebrew the first time you use this.
-
-## Agents can watch a tunnel come up
-
-`grove logs <ref> --tunnel` (and `grove_get_logs` with `tunnel: true`) reads cloudflared's own connection output instead of the script's — the same cursor, `--follow`, and `--grep` support as regular logs.
-]]></description>
-            <enclosure url="https://github.com/RakeshPotnuru/grove-releases/releases/download/v0.8.0/Grove.dmg" length="10501545" type="application/octet-stream" sparkle:edSignature="vW6VmeqhSj8J1u3CVNIB11dFCcGtJ13av6y4r1wZKMZE+rljue6S4J4+jFd1AZkTdJUeG6Dx4XlYjKZUxM4dCQ=="/>
         </item>
     </channel>
 </rss>
